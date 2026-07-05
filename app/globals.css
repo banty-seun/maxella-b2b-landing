@@ -1,26 +1,126 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-poppins: var(--font-poppins);
+  --font-dm-sans: var(--font-dm-sans);
+  --font-manrope: var(--font-manrope);
+  --font-inter: var(--font-inter);
+
+  /* Brand */
+  --color-brand-purple: #6b21d4;
+  --color-brand-purple-cta: #6d28d9;
+  --color-brand-lavender: #a78bfa;
+  --color-brand-lavender-soft: #c4b5fd;
+  --color-brand-lavender-pale: #e7e2ff;
+  --color-brand-bg: #f8f5ff;
+  --color-ink: #0d1b2a;
+  --color-ink-soft: #334155;
+  --color-ink-muted: #4a5568;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  color: #0d1b2a;
+  background: #f8f5ff;
+}
+
+/* Scrollbar utilities for horizontal carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Tracking utilities */
+.tracking-hero {
+  letter-spacing: -1.36px;
+}
+.tracking-display {
+  letter-spacing: -1.2px;
+}
+.tracking-cta {
+  letter-spacing: -1.68px;
+}
+.tracking-section {
+  letter-spacing: -1.16px;
+}
+.tracking-block {
+  letter-spacing: -0.68px;
+}
+.tracking-card {
+  letter-spacing: -0.8px;
+}
+.tracking-pillar {
+  letter-spacing: -0.72px;
+}
+.tracking-label {
+  letter-spacing: 1px;
+}
+
+/* Custom shadows */
+.shadow-card {
+  box-shadow:
+    0px 20px 24px rgba(16, 24, 40, 0.08),
+    0px 8px 8px rgba(16, 24, 40, 0.03);
+}
+.shadow-card-md {
+  box-shadow:
+    0px 4px 8px -2px rgba(16, 24, 40, 0.1),
+    0px 2px 4px -2px rgba(16, 24, 40, 0.06);
+}
+.shadow-nav {
+  box-shadow: 0px 20px 60px -20px rgba(0, 0, 0, 0.1);
+}
+.shadow-purple-glow {
+  box-shadow: 0px 0px 32px 62px rgba(59, 17, 120, 0.23);
+}
+
+/* Gradient backgrounds */
+.bg-final-cta {
+  background-image:
+    linear-gradient(57.22deg, rgba(11, 19, 74, 0.55), rgba(16, 27, 104, 0.55), rgba(27, 46, 176, 0.5)),
+    radial-gradient(at 20% 20%, #4c1d95 0%, transparent 60%),
+    radial-gradient(at 80% 80%, #1e1b4b 0%, transparent 60%),
+    linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+}
+.bg-marketing-section {
+  background-image:
+    linear-gradient(180deg, rgba(10, 6, 20, 0.55) 0%, rgba(10, 6, 20, 0.55) 100%),
+    radial-gradient(at 20% 30%, #3b1170 0%, transparent 50%),
+    radial-gradient(at 80% 70%, #1a0b35 0%, transparent 50%),
+    linear-gradient(135deg, #0c0917 0%, #1a0b35 50%, #0c0917 100%);
+}
+.bg-why-section {
+  background-color: #0a0614;
+  background-image:
+    radial-gradient(at 50% 0%, rgba(139, 92, 246, 0.18) 0%, transparent 45%),
+    radial-gradient(at 0% 100%, rgba(167, 139, 250, 0.12) 0%, transparent 45%),
+    radial-gradient(at 100% 100%, rgba(124, 58, 237, 0.12) 0%, transparent 45%);
+}
+.divider-vertical {
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(255, 255, 255, 0.08) 15%,
+    rgba(255, 255, 255, 0.08) 85%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+.bg-purple-glow-card {
+  background-image:
+    radial-gradient(at 30% 30%, rgba(167, 139, 250, 0.25) 0%, transparent 50%),
+    radial-gradient(at 80% 80%, rgba(124, 58, 237, 0.3) 0%, transparent 50%),
+    linear-gradient(132deg, #1a1230 0%, #2d1b5e 100%);
+}
+.bg-marketplace-card {
+  background-image:
+    radial-gradient(at 30% 20%, rgba(167, 139, 250, 0.4) 0%, transparent 50%),
+    radial-gradient(at 70% 80%, rgba(196, 181, 253, 0.3) 0%, transparent 50%),
+    linear-gradient(135deg, #1e1b4b 0%, #25174b 50%, #1e1b4b 100%);
 }
